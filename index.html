@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A personal portfolio showcasing my skills, projects, and CIT 240 learning.">
+  <title>Arian Jaen Delaroso | Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav container" aria-label="Main navigation">
+    <a class="logo" href="#home">AJ<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li><li><a href="#showcase">Showcase</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☾</button></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section class="hero section" id="home">
+  <div class="container hero-grid">
+    <div>
+      <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+      <h1>Hello, I'm <span>Arian Jaen Delaroso</span>.</h1>
+      <h2>IT Student | Aspiring Web Developer</h2>
+      <p class="lead">I am an Information Technology student who is learning how to build useful and responsive websites. I enjoy exploring technology, practicing programming, and improving my skills through school projects.</p>
+      <div class="actions"><a class="button primary" href="#projects">View Projects</a><a class="button outline" href="#contact">Contact Me</a></div>
+    </div>
+    <aside class="profile-card">
+      <img src="assets/profile.jfif" alt="Arian Jaen Delaroso"class="profile-photo">
+      <h3>Arian Jaen Delaroso</h3><p>Student</p>
+      <span class="status">● Learning and growing</span>
+    </aside>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container narrow">
+    <p class="eyebrow">GET TO KNOW ME</p><h2 class="section-title">About Me</h2>
+    <p class="section-text">My name is Arian Jaen Delaroso. I am an Information Technology student interested in computers, programming, and new technologies. I am currently developing my skills in HTML5, CSS, and JavaScript. My goal is to gain more experience, continue learning, and become a skilled IT professional in the future.</p>
+    <div class="facts">
+      <article><b>Course</b><span>Information Technology</span></article>
+      <article><b>Subject</b><span>CIT 240 – Open Source Programming</span></article>
+      <article><b>Career Goal</b><span>Web Developer / IT Professional</span></article>
+    </div>
+  </div>
+</section>
+
+<section class="section soft-section" id="skills">
+  <div class="container">
+    <p class="eyebrow">MY TECHNICAL KNOWLEDGE</p><h2 class="section-title">Technical Skills Matrix</h2>
+    <p class="section-intro">These are example skill categories. Keep only the technologies and tools you have actually studied or used.</p>
+    <div class="skill-grid">
+      <article class="skill-card"><h3>Languages</h3><div class="tags"><span>HTML5</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>PHP</span></div></article>
+      <article class="skill-card"><h3>Development Tools</h3><div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span></div></article>
+      <article class="skill-card"><h3>Platforms & Concepts</h3><div class="tags"><span>Linux Basics</span><span>MySQL Basics</span><span>Responsive Design</span><span>Web Accessibility</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="container">
+    <p class="eyebrow">SELECTED WORK</p><h2 class="section-title">Featured Projects</h2>
+    <div class="filters"><button class="filter-btn active" data-filter="all">All</button><button class="filter-btn" data-filter="web">Web</button><button class="filter-btn" data-filter="school">School</button></div>
+    <div class="project-grid">
+      <article class="project-card" data-category="web">
+        <div class="project-image"><img src="assets/image.png" alt="IoT-Based Water Quality Monitoring and Automated Feeding for Catfish in Zarraga, Iloilo"></div>
+        <div class="project-content"><p class="category"><h3> Water Quality Monitoring and Automated Feeding for Catfish in Zarraga, Iloilo</h3></p>
+          <p>To help catfish farmers in Zarraga monitor their pond water quality and manage fish feeding automatically.</p>
+
+      
+    </div>
+  </div>
+</section>
+
+<section class="section soft-section" id="showcase">
+  <div class="container narrow">
+    <p class="eyebrow">CIT 240 COURSE WORK</p><h2 class="section-title">Open Source & Capstone Showcase</h2>
+    <p class="section-text">Through CIT 240: Open Source Programming, I am learning to create websites using standard web technologies and manage my source code with Git and GitHub. This portfolio is my capstone deliverable, built with HTML5, CSS3, and vanilla JavaScript and prepared for deployment through GitHub Pages.</p>
+    <div class="showcase-items">
+      <article><b>01 · Web Development</b><p>Using semantic HTML5 elements and responsive CSS layouts.</p></article>
+      <article><b>02 · JavaScript Interactivity</b><p>Adding a mobile navigation menu, smooth scrolling, theme toggle, and project filters.</p></article>
+      <article><b>03 · Open Source Workflow</b><p>Practicing repository organization, Git commits, GitHub documentation, and public deployment.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container narrow">
+    <p class="eyebrow">GET IN TOUCH</p><h2 class="section-title">Contact & Connect</h2>
+    <p class="section-text">Thank you for visiting my portfolio. You can reach me using the contact information below. Replace the sample email and social profile links before publishing.</p>
+    <div class="contact-box">
+      <p><b>Email</b><a href="mailto:your.email@example.com">arianjaendelaroso.com</a></p>
+       <p><b>Facebook</b><a href="mailto:your.email@example.com">Arian Jaen</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><div class="container footer-inner"><p>© <span id="year"></span> Arian Jaen Delaroso. All rights reserved.</p><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
